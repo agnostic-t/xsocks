@@ -1,0 +1,4 @@
+#!/bin/bash
+
+mkdir -p bin
+gcc -o ./bin/test ./code/main.c -D_GNU_SOURCE # -fsanitize=address
